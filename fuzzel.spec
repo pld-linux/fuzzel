@@ -1,11 +1,11 @@
 Summary:	Application launcher for wlroots based Wayland compositors
 Name:		fuzzel
-Version:	1.12.0
+Version:	1.13.0
 Release:	1
 License:	MIT
 Group:		Applications
 Source0:	https://codeberg.org/dnkl/fuzzel/releases/download/%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	5ed277912bfacf0a0dc7f1bcce0bbfe8
+# Source0-md5:	85d545a9a7dae55466f24cb9902f7a04
 URL:		https://codeberg.org/dnkl/fuzzel/
 BuildRequires:	cairo-devel
 BuildRequires:	fcft-devel < 4.0.0
@@ -15,17 +15,20 @@ BuildRequires:	libpng-devel
 BuildRequires:	librsvg-devel
 BuildRequires:	meson >= 0.58.0
 BuildRequires:	ninja
-BuildRequires:	pixman-devel
+BuildRequires:	pixman-devel >= 0.46.0
 BuildRequires:	pkgconfig
+BuildRequires:	python3
+BuildRequires:	python3-modules
 BuildRequires:	rpm-build >= 4.6
 BuildRequires:	rpmbuild(macros) >= 2.042
 BuildRequires:	scdoc
 BuildRequires:	tllist-devel >= 1.0.1
 BuildRequires:	wayland-devel
-BuildRequires:	wayland-protocols >= 1.32
+BuildRequires:	wayland-protocols >= 1.41
 BuildRequires:	xorg-lib-libxkbcommon-devel
 Requires:	fcft < 4.0.0
-Requires:	fcft >= 3.0.0
+Requires:	fcft >= 3.3.1
+Requires:	pixman >= 0.46.0
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
 %description
