@@ -1,24 +1,24 @@
 Summary:	Application launcher for wlroots based Wayland compositors
 Name:		fuzzel
-Version:	1.13.1
+Version:	1.14.0
 Release:	1
 License:	MIT
 Group:		Applications
 Source0:	https://codeberg.org/dnkl/fuzzel/releases/download/%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	98e22f4aab2162b82f599e48802e6020
+# Source0-md5:	f73f538058da88cde4962d7022629830
 URL:		https://codeberg.org/dnkl/fuzzel/
 BuildRequires:	cairo-devel
 BuildRequires:	fcft-devel < 4.0.0
 BuildRequires:	fcft-devel >= 3.0.0
 BuildRequires:	fontconfig-devel
 BuildRequires:	libpng-devel
-BuildRequires:	librsvg-devel
 BuildRequires:	meson >= 0.58.0
 BuildRequires:	ninja
 BuildRequires:	pixman-devel >= 0.46.0
 BuildRequires:	pkgconfig
 BuildRequires:	python3
 BuildRequires:	python3-modules
+BuildRequires:	resvg-devel
 BuildRequires:	rpm-build >= 4.6
 BuildRequires:	rpmbuild(macros) >= 2.042
 BuildRequires:	scdoc
@@ -59,7 +59,8 @@ ZSH completion for fuzzel command line.
 %setup -q
 
 %build
-%meson
+%meson \
+	-Dsvg-backend=resvg
 
 %meson_build
 
