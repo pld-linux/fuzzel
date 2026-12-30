@@ -1,7 +1,7 @@
 Summary:	Application launcher for wlroots based Wayland compositors
 Name:		fuzzel
 Version:	1.15.1
-Release:	1
+Release:	2
 License:	MIT
 Group:		Applications
 Source0:	https://codeberg.org/dnkl/fuzzel/releases/download/%{version}/%{name}-%{version}.tar.gz
